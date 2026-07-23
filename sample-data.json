@@ -1,0 +1,42 @@
+{
+    "users": [
+        {
+            "name": "Admin User",
+            "email": "admin@example.com",
+            "password": "password123",
+            "role": "admin"
+        },
+        {
+            "name": "John Doe",
+            "email": "john@example.com",
+            "password": "password123",
+            "role": "user"
+        },
+        {
+            "name": "Jane Smith",
+            "email": "jane@example.com",
+            "password": "password123",
+            "role": "user"
+        }
+    ],
+    "orders": [
+        {
+            "product": "Laptop Pro",
+            "amount": 1200,
+            "status": "completed",
+            "userId": "REPLACE_WITH_USER_ID"
+        },
+        {
+            "product": "Wireless Mouse",
+            "amount": 25,
+            "status": "completed",
+            "userId": "REPLACE_WITH_USER_ID"
+        },
+        {
+            "product": "Gaming Monitor",
+            "amount": 350,
+            "status": "pending",
+            "userId": "REPLACE_WITH_USER_ID"
+        }
+    ]
+}
